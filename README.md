@@ -132,12 +132,13 @@ Postman and Open Collection request collections.
 - [Crossplane Kubernetes CompositeResourceDefinitions Functions API](https://apis.io/collections/crossplane/postman-crossplane-functions-api/)
 - [Crossplane Kubernetes CompositeResourceDefinitions Providers API](https://apis.io/collections/crossplane/postman-crossplane-providers-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Crossplane — jsonschema rules](https://apis.io/rules/crossplane/crossplane-jsonschema-spectral-rules/)
 - [Crossplane — kubernetes api rules](https://apis.io/rules/crossplane/crossplane-kubernetes-api-rules/)
+- [Crossplane API Rules](https://apis.io/rules/crossplane/crossplane-rules/)
 
 #### Security (2)
 
@@ -177,18 +178,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 66.7 |
+| Contract quality | 74.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 36.9 |
-| Access clarity | 7.9 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 39.3 |
+| Access clarity | 12.8 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 27.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -198,7 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -213,6 +214,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
